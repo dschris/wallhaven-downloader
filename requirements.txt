@@ -1,0 +1,6 @@
+flet
+requests
+pystray
+Pillow
+schedule
+typing-extensions
